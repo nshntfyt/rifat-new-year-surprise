@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Rifat 💗</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#4b1238 0,#190817 48%,#09040d 100%);color:#fff7f3;font-family:Georgia,serif;text-align:center;overflow-x:hidden}
+#lock{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.lock-card{width:min(420px,100%);padding:34px 24px;border:1px solid #d9a65a88;border-radius:26px;background:#210d20dd;box-shadow:0 0 45px #e8a2c533}
+.lock-heart{font-size:48px;animation:pulse 1.5s infinite}.eyebrow{letter-spacing:4px;color:#e9bd78;font:12px Arial,sans-serif;margin:12px 0}
+h1{font-size:clamp(28px,8vw,40px);margin:8px 0;color:#f5d08a}
+.lock-card p{color:#f4dce9;line-height:1.6}
+.dots{font:28px Arial,sans-serif;letter-spacing:12px;margin:20px 0;color:#f3c66f;min-height:38px}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:270px;margin:0 auto}
+.pad button{border:1px solid #d6a75b88;background:#ffffff12;color:white;border-radius:14px;padding:15px;font-size:21px;cursor:pointer}
+.pad button:active{background:#9b4775}.pad .clear{font-size:14px}
+#lock-message{min-height:22px;color:#ffc2d2;font:13px Arial,sans-serif;margin-top:15px}
+#surprise{display:none;padding:28px 18px 60px;max-width:760px;margin:auto}
+.name{font: bold clamp(42px,12vw,76px) Arial,sans-serif;letter-spacing:7px;background:linear-gradient(90deg,#fff0b8,#d99a32,#fff4c9,#b87924);background-size:250%;color:transparent;background-clip:text;-webkit-background-clip:text;animation:shine 3s linear infinite;text-shadow:0 0 28px #f8c76b55;margin:20px 0}
+.card{background:#2a1025cc;border:1px solid #d6a75b77;border-radius:24px;padding:26px 20px;box-shadow:0 0 40px #e88bb533;line-height:1.8;font-size:clamp(17px,4.5vw,20px)}
+button.action{margin:12px 6px;padding:14px 20px;border:0;border-radius:30px;background:linear-gradient(135deg,#f7d58d,#bd743a);color:#351024;font-weight:bold;font-size:16px;cursor:pointer;box-shadow:0 6px 22px #e3a45a44}
+.hidden-message{display:none;margin-top:22px}
+.question{font-size:clamp(24px,6vw,34px);color:#ffcfdf;margin:20px 0}
+.rose{font-size:28px;margin:12px}
+#celebrate{display:none;font-size:24px;color:#ffe1a4;margin:18px}
+.music{background:#1b5e42!important;color:white!important}
+.petal{position:fixed;top:-30px;z-index:0;pointer-events:none;animation:fall linear infinite;opacity:.75}
+#lock,.lock-card,#surprise{position:relative;z-index:1}
+@keyframes shine{to{background-position:250% center}}@keyframes pulse{50%{transform:scale(1.13)}}@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<section id="lock">
+ <div class="lock-card">
+  <div class="eyebrow" style="margin-top:0;margin-bottom:14px">THE YEAR WE MET</div>
+  <div class="lock-heart">💌</div>
+  <div class="eyebrow">A LITTLE SECRET, JUST FOR YOU</div>
+  <h1>Unlock My Heart</h1>
+  <p>Enter our special 4-digit code to open your New Year surprise. 💗</p>
+  <div class="dots" id="dots">○ ○ ○ ○</div>
+  <div class="pad">
+   <button onclick="digit('1')">1</button><button onclick="digit('2')">2</button><button onclick="digit('3')">3</button>
+   <button onclick="digit('4')">4</button><button onclick="digit('5')">5</button><button onclick="digit('6')">6</button>
+   <button onclick="digit('7')">7</button><button onclick="digit('8')">8</button><button onclick="digit('9')">9</button>
+   <button class="clear" onclick="clearPin()">CLEAR</button><button onclick="digit('0')">0</button><button class="clear" onclick="backspace()">⌫</button>
+  </div>
+  <div id="lock-message"></div>
+ </div>
+</section>
+<main id="surprise">
+ <div class="rose">🌹 ✨ 🌹</div>
+ <div class="eyebrow">A NEW YEAR MESSAGE FOR</div>
+ <div class="name">RIFAT</div>
+ <button class="action" onclick="reveal('letter')">Open My Heart 💌</button>
+ <section class="hidden-message card" id="letter">
+  Happy New Year Rifat💗<br>
+  You're the sweetest and most charismatic person I met this year, and I want to be with you forever, so this new year of 2027 I'd like to ask you, Will you be mine??<br>
+  I love talking to you and seriously want you as the last girl I ever dated🫠🥰<br>
+  (Achha baba theek hai, nhi krenge bachhe, aap jaisa bologe waisa hoga ❤️🥀)<br>
+  <strong>I LOVE YOU IN ALL FORMS POSSIBLE 💗✨</strong>
+  <div><button class="action" onclick="reveal('proposal')">There's one more thing… 💗</button></div>
+ </section>
+ <section class="hidden-message" id="proposal">
+  <div class="question">WILL YOU BE MINE? 💍</div>
+  <button class="action" onclick="yes()">YES ❤️</button>
+  <button class="action" onclick="yes()">YES, A THOUSAND TIMES ❤️</button>
+ </section>
+ <div id="celebrate">YAYYYY! YOU JUST MADE MY YEAR! 💗🥹🌹✨</div>
+ <p><button class="action music" onclick="window.open('https://open.spotify.com/track/7fW9J3EpVWVN1ouv0slAs0','_blank')">♫ Play our song on Spotify</button></p>
+ <div class="rose">🌹 💗 🌹</div>
+</main>
+<script>
+let entered='';
+const PIN='2026';
+function updateDots(){document.getElementById('dots').textContent=entered.padEnd(4,'○').split('').join(' ')}
+function digit(n){if(entered.length>=4)return;entered+=n;updateDots();if(entered.length===4){if(entered===PIN){document.getElementById('lock').style.display='none';document.getElementById('surprise').style.display='block';startPetals()}else{document.getElementById('lock-message').textContent='Not quite, sweetheart. Try again 💗';setTimeout(()=>{entered='';updateDots();document.getElementById('lock-message').textContent=''},900)}}}
+function clearPin(){entered='';updateDots();document.getElementById('lock-message').textContent=''}
+function backspace(){entered=entered.slice(0,-1);updateDots()}
+function reveal(id){document.getElementById(id).style.display='block';if(id==='proposal')document.getElementById('proposal').scrollIntoView({behavior:'smooth',block:'center'})}
+function yes(){document.getElementById('celebrate').style.display='block';for(let i=0;i<35;i++){const e=document.createElement('span');e.className='petal';e.textContent=['💗','🌹','✨','💕'][i%4];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(2+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)}}
+function startPetals(){for(let i=0;i<18;i++){const e=document.createElement('span');e.className='petal';e.textContent='🌸';e.style.left=Math.random()*100+'vw';e.style.animationDuration=(5+Math.random()*7)+'s';e.style.animationDelay=(-Math.random()*8)+'s';document.body.appendChild(e)}}
+updateDots();
+</script>
+</body>
+</html>
